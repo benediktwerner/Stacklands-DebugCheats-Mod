@@ -31,8 +31,16 @@
       <HintPath>$(GAME_DATA_PATH)/Managed/UnityEngine.UI.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>$(GAME_DATA_PATH)/Managed/Unity.TextMeshPro.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Reference Include="Unity.InputSystem">
       <HintPath>$(GAME_DATA_PATH)/Managed/Unity.InputSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SokLoc">
+      <HintPath>$(GAME_DATA_PATH)/Managed/SokLoc.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>
@@ -75,5 +83,7 @@
     <Copy SourceFiles="manifest.json" DestinationFolder="$(MOD_PATH)" />
     <Copy SourceFiles="icon.png" DestinationFolder="$(MOD_PATH)" />
     <Copy SourceFiles="workshop.txt" DestinationFolder="$(MOD_PATH)" />
+    <Copy SourceFiles="localization.tsv" DestinationFolder="$(MOD_PATH)" Condition="Exists('localization.tsv')" />
+    <Copy SourceFiles="debug_i18n.tsv" DestinationFolder="$(MOD_PATH)" Condition="Exists('debug_i18n.tsv')" />
   </Target>
 </Project>
