@@ -24,6 +24,9 @@ namespace DebugCheats
 
         public static ConfigFile ConfigFile;
 
+        /// <summary>Directory this mod was loaded from (used to locate the translation tables).</summary>
+        public static string ModDirectory;
+
         private ConfigEntry<T> CreateConfig<T>(string name, T defaultValue, string description)
         {
             return Config.GetEntry<T>(name, defaultValue, new ConfigUI { Tooltip = description });
@@ -32,6 +35,7 @@ namespace DebugCheats
         private void Awake()
         {
             L = Logger;
+            ModDirectory = Path;
             Enabled = CreateConfig("Enabled", true, "Can be used to disable the whole mod");
             DebugKey = CreateConfig("Debug Menu Shortcut", "F1", "Key to toggle the debug menu.");
             SetDebugHotkey(DebugKey.Value);
@@ -58,7 +62,12 @@ namespace DebugCheats
                 "Prevents game over when all villagers are dead."
             );
 
+            // Both entry points are needed: PatchAll(Type) only picks up the patches declared
+            // directly on Plugin (method-level [HarmonyPatch]), while PatchAll() walks the whole
+            // assembly and finds the class-level patches in DebugTextTranslator. PatchAll(Type)
+            // does not descend into nested types, so the UI translation patches would be skipped.
             Harmony.PatchAll(typeof(Plugin));
+            Harmony.PatchAll();
             ConfigFile = Config;
         }
 

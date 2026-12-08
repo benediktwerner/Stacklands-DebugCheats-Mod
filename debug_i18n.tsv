@@ -1,0 +1,82 @@
+key	Chinese (Simplified)
+General	常规
+Cards	卡牌
+Cutscenes	过场
+Shortcuts	快捷键
+Status effects	状态效果
+Saves	存档
+Presets	预设
+Toggles	开关
+Actions	操作
+Scenarios	场景
+Unlock all booster packs	解锁全部增强包
+Unlock base game ideas	解锁本体全部主意
+Unlock all base game ideas	解锁本体全部主意
+Unlock all ideas	解锁全部主意
+Unlock all quests	解锁全部任务
+Spawn full coin chest	生成满的金币箱
+Start Cities Run	开始城市模式
+End current moon	结束当前月亮
+Reset Run vars	重置本局变量
+Reset Run variables	重置本局变量
+Spawn enemies	生成敌人
+Go to Island	前往岛屿
+Spawn demon	生成恶魔
+Spawn demon lord	生成恶魔领主
+Spawn kraken	生成海怪
+Witch forest	女巫森林
+Make Debug Save	生成调试存档
+Open Saves Directory	打开存档目录
+Open Preset Directory	打开预设目录
+Open Presets Directory	打开预设目录
+Make Board Preset	生成桌面预设
+Right click to archive save	右键点击归档存档
+Right click to load preset	右键点击载入预设
+Hover + C: Copy card	悬停 + C：复制卡牌
+Hover + R: Remove/kill card	悬停 + R：移除/杀死卡牌
+Hover + Z: Complete progress	悬停 + Z：完成进度
+Hover + U: Remove status effect	悬停 + U：移除状态效果
+Hover + H: Heal card	悬停 + H：治疗卡牌
+Endless moon: ON	无尽月亮年：开
+Endless moon: OFF	无尽月亮年：关
+Peaceful mode: ON	和平模式：开
+Peaceful mode: OFF	和平模式：关
+Use food: ON	使用食物：开
+Use food: OFF	使用食物：关
+---MISSING---	—缺失—
+Cursed Worlds	诅咒世界
+happiness_middle	幸福·中段
+happiness_food	幸福·食物
+happiness_end	幸福·结局
+greed_middle	贪婪·中段
+greed_end	贪婪·结局
+death_middle	死亡·中段
+death_middle_villager	死亡·村民
+death_end	死亡·结局
+cities_disaster	城市·灾难
+cities_festival	城市·节庆
+cities_first_energy	城市·初次发电
+first_landmark	第一座地标
+cities_first_moon	城市·第一个月亮年
+cities_landfill_overflow	城市·垃圾溢出
+cities_pack_sale	城市·卡包特卖
+cities_start	城市·起步
+cities_time_machine	城市·时间机器
+cities_event_ufo	城市·UFO 事件
+cities_villager_timemachine	城市·村民与时间机器
+cities_wellbeing_10	城市·福祉 10
+cities_wellbeing_20	城市·福祉 20
+cities_wellbeing_30	城市·福祉 30
+Enabled	启用
+Debug Menu Shortcut	调试菜单快捷键
+Debug Keys Enabled	启用调试快捷键
+Override Max Cards	卡牌上限
+Disable Eating	禁用进食
+Infinite Months	无限月亮年
+Disable Game Over	禁用游戏结束
+Can be used to disable the whole mod	用于整体关闭这个 mod。
+Key to toggle the debug menu.	开/关调试菜单的按键。
+Enable additional debugging shortcuts	启用额外的调试快捷键
+Override maximum number of cards. Set to -1 to use the game's default calculation.	覆盖卡牌数量上限。设为 -1 则使用游戏默认的计算方式。
+Same as the option in the game's debug menu but stored persistently.	与游戏调试菜单里的同名选项效果相同，但会持久保存。
+Prevents game over when all villagers are dead.	所有村民死亡时也不会触发游戏结束。

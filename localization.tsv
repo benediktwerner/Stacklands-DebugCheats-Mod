@@ -1,0 +1,28 @@
+Term	Notes	English	Chinese (Simplified)
+label_debug_general	Debug 面板：General 页签	General	常规
+label_debug_cards	Debug 面板：Cards 页签	Cards	卡牌
+label_debug_shortcuts	Debug 面板：Shortcuts 页签	Shortcuts	快捷键
+label_debug_effects	Debug 面板：Status effects 页签	Status effects	状态效果
+label_debug_endless_moon	Debug 面板：无尽月亮开关	Endless moon	无尽月亮年
+label_debug_toggle_peaceful_mode	Debug 面板：和平模式开关	Peaceful mode	和平模式
+label_debug_toggle_no_food	Debug 面板：不使用食物开关	Not using Food	不使用食物
+label_debug_need_villagers	Debug 面板：无需村民开关	Need villager	无需村民
+label_debug_no_energy	Debug 面板：不用电开关	No Energy	不用电
+label_debug_unlock_boosters	Debug 面板按钮	Unlock all booster packs	解锁全部增强包
+label_debug_unlock_ideas	Debug 面板按钮	Unlock all ideas	解锁全部主意
+label_debug_unlock_quests	Debug 面板按钮	Unlock all quests	解锁全部任务
+label_debug_coin_chest	Debug 面板按钮	Spawn full coin chest	生成满的金币箱
+label_debug_end_moon	Debug 面板按钮	End current moon	结束当前月亮年
+label_debug_reset_run	Debug 面板按钮	Reset run vars	重置本局变量
+label_debug_spawn_enemies	Debug 面板按钮	Spawn Enemies	生成敌人
+label_debug_start_cities_run	Debug 面板按钮	Start Cities Run	开始城市模式
+label_debug_scenario_island	Debug 面板场景	Go to the Island	前往岛屿
+label_debug_scenario_demon	Debug 面板场景	Spawn the Demon	生成恶魔
+label_debug_scenario_demon_lord	Debug 面板场景	Spawn the Demon Lord	生成恶魔领主
+label_debug_scenario_kraken	Debug 面板场景	Spawn the Kraken	生成海怪
+label_debug_scenario_witch_forest	Debug 面板场景	Go to witch forest	女巫森林
+label_debug_shortcut_copy	Debug 面板快捷键	Hover + C: Copy card	悬停 + C：复制卡牌
+label_debug_shortcut_delete	Debug 面板快捷键	Hover + R: Remove/kill card	悬停 + R：移除/杀死卡牌
+label_debug_shortcut_progress	Debug 面板快捷键	Hover + Z: Complete progress	悬停 + Z：完成进度
+label_debug_shortcut_status	Debug 面板快捷键	Hover + U: Remove status effect	悬停 + U：移除状态效果
+label_debug_shortcut_heal	Debug 面板快捷键	Hover + H: Heal card	悬停 + H：治疗卡牌
