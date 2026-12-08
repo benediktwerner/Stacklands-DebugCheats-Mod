@@ -15,6 +15,27 @@ Adds various (configurable) debug cheats to make testing stuff easier:
 - Allows modifying the equipment of enemies
 - Allows dragging enemies, portals, and pirate boats
 
+## Localization
+
+The mod ships a Chinese (Simplified) localization of its own config screen and of the game's
+debug panel. Both are plain TSV files that are copied next to the DLL:
+
+| File | Purpose |
+| --- | --- |
+| `localization.tsv` | SokLoc terms owned by this mod (`label_debug_*`, `on_off`, …), read by the game's own localization loader |
+| `debug_i18n.tsv` | English source string → Chinese, for text that is baked into the game's prefabs and never goes through SokLoc (tab labels, section headers, shortcut hints, save buttons, config labels/tooltips) |
+
+`debug_i18n.tsv` is two columns, `key` (the English original) and `Chinese (Simplified)`.
+`DebugTextTranslator.cs` loads it, picks the Chinese column whenever the game language is a
+Chinese variant, and otherwise leaves every string untouched — so English stays byte-identical
+and other languages simply see the original English text.
+
+The Chinese column is matched by header name (any header containing `Chinese`, so a
+`Chinese (Traditional)` column can be added without code changes). Missing file, missing
+column, or an empty cell all mean "keep the original text", and the config keys
+(`Enabled`, `Override Max Cards`, …) are never renamed, so existing `config.json` files
+keep working across versions.
+
 ## Possible keyboard hotkey values
 
 You can configure the debug menu hotkey in the settings. Unfortunately, the game currently doesn't have a proper way to set hotkeys for mods so you have to enter the name of the hotkey you want to use. Valid values are:
